@@ -6,6 +6,8 @@ repos:
       - id: terraform_validate
       - id: terraform_tflint
       - id: terraform_docs
+        args:
+          - --args=--config=.terraform-docs.yml
   - repo: https://github.com/gitleaks/gitleaks
     rev: v8.30.1
     hooks:
