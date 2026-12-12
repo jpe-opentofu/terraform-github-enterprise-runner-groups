@@ -1,5 +1,10 @@
 # GitHub Enterprise Actions Runner Groups
 
+> [!WARNING]
+> Deprecated. This module wraps a single resource type, `github_enterprise_actions_runner_group`. Declare that resource directly in
+> your configuration instead, with a `moved` block from this module's address to keep state. See
+> [When to write a module](https://developer.hashicorp.com/terraform/language/modules/develop).
+
 This module manages GitHub Enterprise Actions runner groups with the `integrations/github` provider, including workflow restrictions and stable outputs
 for group names and IDs.
 
