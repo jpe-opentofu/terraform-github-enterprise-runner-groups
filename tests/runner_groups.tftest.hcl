@@ -14,7 +14,7 @@ run "unrestricted_group_clears_selected_workflows" {
   }
 
   assert {
-    condition     = github_enterprise_actions_runner_group.this["runners-public"].selected_workflows == []
+    condition     = length(github_enterprise_actions_runner_group.this["runners-public"].selected_workflows) == 0
     error_message = "An unrestricted runner group must plan with no selected workflows."
   }
 }
@@ -32,7 +32,7 @@ run "restricted_group_keeps_selected_workflows" {
   }
 
   assert {
-    condition     = github_enterprise_actions_runner_group.this["deploy"].selected_workflows == ["example-org/example-repo/.github/workflows/deploy.yml@refs/heads/main"]
+    condition     = github_enterprise_actions_runner_group.this["deploy"].selected_workflows == tolist(["example-org/example-repo/.github/workflows/deploy.yml@refs/heads/main"])
     error_message = "A restricted runner group must retain its selected workflows."
   }
 }
