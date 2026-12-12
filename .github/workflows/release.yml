@@ -5,7 +5,7 @@ on:
 permissions: {}
 jobs:
   release:
-    uses: jpe-opentofu/.github/.github/workflows/_release.yml@v1
+    uses: JacobPEvans/.github/.github/workflows/_release.yml@v1
     permissions:
       contents: write
       pull-requests: write

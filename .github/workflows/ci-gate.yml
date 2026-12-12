@@ -14,7 +14,7 @@ jobs:
       contents: read
       pull-requests: read
       actions: write
-    uses: jpe-opentofu/.github/.github/workflows/_ci-gate.yml@v1
+    uses: JacobPEvans/.github/.github/workflows/_ci-gate.yml@v1
     with:
       profile: tofu
       tofu_ci: true
